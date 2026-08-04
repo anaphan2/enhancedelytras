@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:elytra",
+    "X": "#minecraft:copper_tool_materials"
+  },
+  "pattern": [
+    "XEX"
+  ],
+  "result": {
+    "id": "enhancedelytras:copper_bladed_elytra"
+  }
+}

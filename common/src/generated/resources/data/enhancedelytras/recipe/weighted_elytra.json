@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:elytra",
+    "X": "minecraft:heavy_core"
+  },
+  "pattern": [
+    "XEX"
+  ],
+  "result": {
+    "id": "enhancedelytras:weighted_elytra"
+  }
+}

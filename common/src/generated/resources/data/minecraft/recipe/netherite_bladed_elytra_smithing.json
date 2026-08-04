@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "enhancedelytras:diamond_bladed_elytra",
+  "result": {
+    "id": "enhancedelytras:netherite_bladed_elytra"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

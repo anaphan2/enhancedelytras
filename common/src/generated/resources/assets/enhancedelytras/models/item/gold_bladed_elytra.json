@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "enhancedelytras:item/gold_bladed_elytra"
+  }
+}

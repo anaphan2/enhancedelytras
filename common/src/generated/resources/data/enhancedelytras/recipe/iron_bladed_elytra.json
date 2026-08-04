@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "minecraft:elytra",
+    "X": "#minecraft:iron_tool_materials"
+  },
+  "pattern": [
+    "XEX"
+  ],
+  "result": {
+    "id": "enhancedelytras:iron_bladed_elytra"
+  }
+}
